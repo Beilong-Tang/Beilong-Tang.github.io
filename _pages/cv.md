@@ -17,5 +17,5 @@ Below is my CV. It can also be accessed at [here]({{ site.url }}{{ site.baseurl 
   </p>
 </object>
 
-_Last update: __August 26th, 2025__._ 
+_Last update: __November 26th, 2026__._ 
 
